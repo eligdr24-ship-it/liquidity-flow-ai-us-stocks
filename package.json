@@ -2,7 +2,7 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "start": "vite --host 0.0.0.0"
+    "start": "vite preview --host 0.0.0.0 --port ${PORT:-4173}"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
@@ -13,6 +13,7 @@
     "recharts": "latest"
   },
   "devDependencies": {},
-  "name": "liquidity-flow-ai-us-stocks",
-  "description": "Smart money liquidity scanner dashboard for US stocks and ETFs"
+  "name": "liquidity-flow-ai-us-stocks-v2",
+  "description": "Smart money liquidity scanner dashboard for US stocks and ETFs",
+  "version": "2.0.0"
 }

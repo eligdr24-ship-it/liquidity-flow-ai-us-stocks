@@ -1,14 +1,17 @@
-# Liquidity Flow AI — US Stock Market Version
+# Liquidity Flow AI — US Stocks Edition 2.0
 
-Apple-style smart money / liquidity dashboard for US stocks and ETFs.
+Apple-style Smart Money / ICT-inspired dashboard for US stocks and ETFs.
 
 ## Included
-- US stock watchlist mode
-- Smart money score
-- Buy/Sell setup detection
-- Liquidity levels
-- Trade journal learning
-- Mobile responsive dashboard
+- Render host fix: `vite.config.js` includes `allowedHosts: true`
+- US stock + ETF watchlist scanner
+- Smart Money Score
+- Liquidity sweep logic
+- Previous high / previous low levels
+- Entry, stop, TP1, TP2, and R:R display
+- Trade journal learning module
+- Win/loss analytics
+- Mobile responsive UI
 
 ## Watchlist
 AAPL, MSFT, NVDA, TSLA, AMZN, META, GOOGL, AMD, NFLX, AVGO, PLTR, SMCI, COIN, MSTR, JPM, BAC, WMT, COST, LLY, UNH, XOM, CVX, BA, DIS, NKE, CRM, ORCL, INTC, QQQ, SPY.
@@ -19,4 +22,13 @@ npm install
 npm run dev
 ```
 
-Educational / paper-trading dashboard only. It does not connect to a broker or place trades.
+## Deploy on Render
+Use these settings:
+
+- Build Command: `npm install && npm run build`
+- Start Command: `npm run start`
+
+Or use the included `render.yaml`.
+
+## Important
+This is an educational / paper-trading dashboard only. It does not connect to a broker, does not place trades, and does not provide financial advice.
